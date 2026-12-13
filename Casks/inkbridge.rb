@@ -1,6 +1,6 @@
 cask "inkbridge" do
-  version "1.2.0"
-  sha256 "f24b4ebc4d5f9b9e775d6b726a8f6a50e4a0f471f5a17e894e9e1162cb2b6521"
+  version "1.2.1"
+  sha256 "99ab9322a14f7d826a72a0170dcdeb0a8253fb06cfb5fe0c53a9c791131daf05"
 
   url "https://github.com/xxm-studio/homebrew-inkbridge/releases/download/v#{version}/InkBridge-#{version}.dmg",
       verified: "github.com/xxm-studio/homebrew-inkbridge/"
