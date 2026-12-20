@@ -1,6 +1,6 @@
 cask "inkbridge" do
-  version "1.3.0"
-  sha256 "fc8f7d92c63724722a010179c2d9aa44b1885f1ecb1105e8de3aa354048744ad"
+  version "1.3.1"
+  sha256 "54a77097b032de21a35f856530ab120b7713c6c2047962f217e2b2b7de323a1d"
 
   url "https://dl.xxmstudio.com/inkbridge/macos/InkBridge-#{version}.dmg"
   name "InkBridge"
@@ -12,6 +12,7 @@ cask "inkbridge" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on macos: :sonoma
 
   app "InkBridge.app"
