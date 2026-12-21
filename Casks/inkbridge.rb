@@ -1,6 +1,6 @@
 cask "inkbridge" do
-  version "1.3.1"
-  sha256 "54a77097b032de21a35f856530ab120b7713c6c2047962f217e2b2b7de323a1d"
+  version "1.3.2"
+  sha256 "2285de62b45c42f0a6dd4fbf5672548933349fa4596cf25a99a871ba921e3346"
 
   url "https://dl.xxmstudio.com/inkbridge/macos/InkBridge-#{version}.dmg"
   name "InkBridge"
