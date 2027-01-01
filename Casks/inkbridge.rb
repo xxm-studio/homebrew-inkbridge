@@ -1,11 +1,11 @@
 cask "inkbridge" do
-  version "1.3.2"
-  sha256 "2285de62b45c42f0a6dd4fbf5672548933349fa4596cf25a99a871ba921e3346"
+  version "1.4.0"
+  sha256 "a5b07434da2b687713eabed334af9c4dadcef2632f62ed03f6bef8f3a1250ff5"
 
   url "https://dl.xxmstudio.com/inkbridge/macos/InkBridge-#{version}.dmg"
   name "InkBridge"
-  desc "Use an iPad and Apple Pencil as a graphics tablet"
-  homepage "https://inkbridge.pages.dev/"
+  desc "Turn your iPad or iPhone into a drawing tablet, trackpad, and laser remote"
+  homepage "https://xxmstudio.com/inkbridge/"
 
   livecheck do
     url "https://github.com/xxm-studio/homebrew-inkbridge"
